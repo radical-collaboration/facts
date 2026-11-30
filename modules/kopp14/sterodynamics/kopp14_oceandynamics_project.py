@@ -82,6 +82,11 @@ def kopp14_project_oceandynamics(nsamps, seed, pipeline_id):
 		# Generate the samples for this year
 		temp = t.ppf(norm.cdf(norm_inv_perm), ThermExpDOF[this_year_ind])
 		#temp = t.ppf(norm.cdf(norm_inv_perm), ThermExpN[i]-1)  # Replicates bug in K14 master code
+		
+		# Randomly sample indices
+		#temp_idx = rng.choice(np.arange(len(temp)), nsamps)
+		#temp = temp[temp_idx]
+		
 		thermsamps[:,i] = (ThermExpScale * temp * ThermExpStd[this_year_ind]) + ThermExpMean[this_year_ind]
 
 	# Save the global thermal expansion projections to a pickle
@@ -138,7 +143,7 @@ if __name__ == '__main__':
 
 	# Define the command line arguments to be expected
 	parser.add_argument('--nsamps', '-n', help="Number of samples to generate [default=20000]", default=20000, type=int)
-	parser.add_argument('--seed', '-s', help="Seed value for random number generator [default=1234]", default=1234, type=int)
+	parser.add_argument('--seed', '-s', help="Seed value for random number generator [default=4321]", default=4321, type=int)
 	parser.add_argument('--pipeline_id', help="Unique identifier for this instance of the module")
 
 	# Parse the arguments
