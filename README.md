@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/151614681.svg)](https://zenodo.org/badge/latestdoi/151614681)
 
-**FACTS v1 will soon be deprecated. See [fact-sealevel.org](https://www.fact-sealevel.org) for mode information on FACTS2.**
+**FACTS v1 will soon be deprecated. See [fact-sealevel.org](https://www.fact-sealevel.org) for more information on FACTS2.**
 
 The Framework for Assessing Changes To Sea-level (FACTS) is an open-source modular, scalable, and extensive framework for global mean, regional, and extreme sea level projection that is designed to support the characterization of ambiguity in sea-level projections. It is designed so users can easily explore deep uncertainty by investigating the implications on GMSL, RSL, and ESL of different choices for different processes. Its modularity allows components to be represented by either simple or complex model. Because it is built upon the Radical-PILOT computing stack, different modules can be dispatched for execution on resources appropriate to their computational complexity.
 
